@@ -1,6 +1,8 @@
 package com.playmonumenta.libraryofsouls;
 
 import com.goncalomb.bukkit.mylib.reflect.NBTTagCompound;
+import com.playmonumenta.libraryofsouls.utils.MMLog;
+import java.util.function.Consumer;
 import net.kyori.adventure.text.Component;
 import org.bukkit.Location;
 import org.bukkit.NamespacedKey;
@@ -29,5 +31,10 @@ public interface Soul extends SoulGroup {
 	/* Whether the mob has the tag "Elite" or not */
 	boolean isElite();
 
-	Entity summon(Location loc);
+	Entity summon(Location loc, Consumer<Entity> preSpawnActon);
+
+	default Entity summon(Location loc) {
+		return summon(loc, e -> {
+		});
+	}
 }
