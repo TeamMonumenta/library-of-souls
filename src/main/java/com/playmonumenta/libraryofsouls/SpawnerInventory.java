@@ -15,6 +15,7 @@ import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
 import org.bukkit.Location;
 import org.bukkit.Material;
 import org.bukkit.Sound;
+import org.bukkit.SoundCategory;
 import org.bukkit.block.Block;
 import org.bukkit.block.BlockFace;
 import org.bukkit.block.CreatureSpawner;
@@ -97,7 +98,7 @@ public class SpawnerInventory extends CustomInventory {
 		Block block = findSafeAirBlock(player.getLocation());
 		if (block == null) {
 			player.sendMessage(Component.text("There is no nearby air block to construct the spawner").color(NamedTextColor.RED));
-			player.playSound(player.getLocation(), Sound.ENTITY_SHULKER_HURT, 1, 1);
+			player.playSound(player.getLocation(), Sound.ENTITY_SHULKER_HURT, SoundCategory.PLAYERS, 1, 1);
 			return;
 		}
 
