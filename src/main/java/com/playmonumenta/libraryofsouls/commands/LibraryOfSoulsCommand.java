@@ -217,8 +217,7 @@ public class LibraryOfSoulsCommand {
 				Location pos1 = args.getByArgument(pos1Arg);
 				Location pos2 = args.getByArgument(pos2Arg);
 				BoundingBox bb = BoundingBox.of(pos1, pos2);
-				getSoulGroup(args.getByArgument(new ScoreHolderArgument.Single("groupLabel").replaceSuggestions(LIST_SOUL_GROUPS_FUNCTION))).summonGroup(new Random(), pos1.getWorld(), bb, e -> {
-				});
+				getSoulGroup(args.getByArgument(new ScoreHolderArgument.Single("groupLabel").replaceSuggestions(LIST_SOUL_GROUPS_FUNCTION))).summonGroup(new Random(), pos1.getWorld(), bb);
 			})
 			.register();
 

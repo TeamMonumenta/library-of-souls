@@ -37,4 +37,9 @@ public interface SoulGroup {
 
 	/* Attempt to summon the soul group; may summon fewer mobs if spawn conditions are not met */
 	List<Entity> summonGroup(Random random, World world, BoundingBox spawnBb, Consumer<Entity> preSpawnActon);
+
+	default List<Entity> summonGroup(Random random, World world, BoundingBox spawnBb) {
+		return summonGroup(random, world, spawnBb, e -> {
+		});
+	}
 }
