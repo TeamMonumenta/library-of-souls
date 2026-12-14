@@ -202,8 +202,7 @@ public class LibraryOfSoulsCommand {
 			.withArguments(locationArg)
 			.withArguments(new StringArgument("mobLabel").replaceSuggestions(LIST_MOBS_FUNCTION))
 			.executes((sender, args) -> {
-				getSoul(args.getByArgument(new StringArgument("mobLabel").replaceSuggestions(LIST_MOBS_FUNCTION))).summon(args.getByArgument(locationArg), e -> {
-				});
+				getSoul(args.getByArgument(new StringArgument("mobLabel").replaceSuggestions(LIST_MOBS_FUNCTION))).summon(args.getByArgument(locationArg));
 			})
 			.register();
 
