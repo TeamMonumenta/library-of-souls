@@ -1,7 +1,6 @@
 package com.playmonumenta.libraryofsouls;
 
 import com.goncalomb.bukkit.mylib.reflect.NBTTagCompound;
-import com.playmonumenta.libraryofsouls.utils.MMLog;
 import java.util.function.Consumer;
 import net.kyori.adventure.text.Component;
 import org.bukkit.Location;
