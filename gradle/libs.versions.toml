@@ -5,7 +5,7 @@ log4j = "2.17.1"
 mixinapi = "2.0.0"
 monumenta-common = "1.4.1"
 nbtapi = "2.12.0-SNAPSHOT"
-nbteditor = "4.1"
+nbteditor = "4.4"
 redissync = "7.0.0"
 
 [libraries]
@@ -15,5 +15,5 @@ log4j-core = { module = "org.apache.logging.log4j:log4j-core", version.ref = "lo
 mixinapi = { module = "com.playmonumenta.papermixins:plugin-api", version.ref = "mixinapi" }
 monumenta-common = { module = "com.playmonumenta:monumenta-common", version.ref = "monumenta-common" }
 nbtapi = { module = "de.tr7zw:item-nbt-api-plugin", version.ref = "nbtapi" }
-nbteditor = { module = "com.playmonumenta:nbteditor", version.ref = "nbteditor" }
+nbteditor = { module = "nbteditor:nbteditor", version.ref = "nbteditor" }
 redissync = { module = "com.playmonumenta:redissync", version.ref = "redissync" }
